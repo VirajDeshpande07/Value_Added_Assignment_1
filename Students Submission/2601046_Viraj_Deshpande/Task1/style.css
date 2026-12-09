@@ -1,4 +1,4 @@
-/* Removes default browser spacing so everything starts clean */
+
 * {
   margin: 0;
   padding: 0;
@@ -20,7 +20,7 @@ body {
   padding: 0 24px;
 }
 
-/* ================= NAVBAR STYLES ================= */
+/*  NAVBAR STYLES  */
 .navbar {
   background-color: #ffffff;
   border-bottom: 1px solid #e5e7eb; /* Thin light grey line under navbar */
@@ -86,7 +86,7 @@ body {
   background-color: #4a23b5;
 }
 
-/* ================= HERO SECTION STYLES ================= */
+/*  HERO SECTION STYLES  */
 .hero {
   padding: 60px 0;
   background-color: #faf9ff; /* Very light purple background */
@@ -175,7 +175,7 @@ body {
   display: block;
 }
 
-/* ================= FEATURE CARDS STYLES ================= */
+/*  FEATURE CARDS STYLES */
 .features {
   padding: 40px 0 70px 0;
   background-color: #f5f3ff; /* Soft purple tint behind cards */
